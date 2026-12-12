@@ -22,10 +22,22 @@ The Lab Management System is designed to streamline the management of labs, allo
 - MongoDB instance running or MongoDB Atlas account.
 - Firebase project setup for Google login.
 
-### Installing ⚙️
+
+## Installing ⚙️
+
 1. Clone the repository:
+
    ```bash
-   git clone https://github.com/Yash-Medhane/Final-Year-Project.git
+   git clone https://github.com/Mayurkapase/final-year-project-mern_.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd final-year-project-mern_
+   ```
+
+3. Install dependencies and configure the environment variables as required by the project.
 
 # The future belongs to those who believe in the beauty of their dreams. ✨🚀
 "# final-year-project-mern_" 
